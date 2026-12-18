@@ -16,6 +16,8 @@ visible per session.
 - Practical templates and checklists that work in any repo, with any agents
   that can read Markdown.
 
+I also run a personal Telegram assistant and home-lab automation; the black cat is its mascot and now supervises this profile.
+
 ## Honest status
 
 I am validating whether a paid full version of the kit is worth building.
